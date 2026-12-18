@@ -1,15 +1,15 @@
 # Sentiment Lab BR | Análise de Sentimentos em Computação — UFRGS
 
-[![UFRGS · Lúmina](https://img.shields.io/badge/UFRGS-L%C3%BAmina-173F68?style=flat-square)](https://lumina.ufrgs.br/)
-[![Certificação](https://img.shields.io/badge/Certificado-20h%20%7C%20100%25-198754?style=flat-square)](docs/evidencias/certificado-ufrgs.pdf)
+[![UFRGS](https://img.shields.io/badge/UFRGS-L%C3%BAmina-173F68?style=flat-square)](https://lumina.ufrgs.br/)
+[![Certificado](https://img.shields.io/badge/Certificado-20h%20%7C%20100%25-198754?style=flat-square)](docs/evidencias/certificado-ufrgs.pdf)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Docker](https://img.shields.io/badge/Dockerfile-lint%20aprovado-2496ED?style=flat-square&logo=docker&logoColor=white)](docs/evidencias/docker-validacao.txt)
-[![CI GitHub Actions](https://github.com/ricardoleite21-chronos/ufrgs-sentiment-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/ricardoleite21-chronos/ufrgs-sentiment-studio/actions/workflows/ci.yml)
-[![Testes locais](https://img.shields.io/badge/Testes%20locais-41%20aprovados-198754?style=flat-square)](docs/evidencias/pytest.txt)
-[![Coverage](https://img.shields.io/badge/Cobertura-96.21%25-198754?style=flat-square)](docs/evidencias/pytest.txt)
-[![Macro F1](https://img.shields.io/badge/Macro%20F1%20teste-70.51%25-147D82?style=flat-square)](artifacts/metrics.json)
+[![Docker](https://img.shields.io/badge/Dockerfile-Lint%20Aprovado-2496ED?style=flat-square&logo=docker&logoColor=white)](docs/evidencias/docker-validacao.txt)
+[![GitHub Actions](https://img.shields.io/badge/CI-Validada%20Localmente-2088FF?style=flat-square&logo=githubactions&logoColor=white)](docs/evidencias/ci-validacao.txt)
+[![Tests](https://img.shields.io/badge/Tests-41%20Passed-198754?style=flat-square&logo=pytest&logoColor=white)](docs/evidencias/pytest.txt)
+[![Coverage](https://img.shields.io/badge/Coverage-96.21%25-198754?style=flat-square)](docs/evidencias/pytest.txt)
+[![Macro F1](https://img.shields.io/badge/Macro%20F1-70.51%25-147D82?style=flat-square)](artifacts/metrics.json)
 
 **Laboratório de NLP aplicado à análise de avaliações de consumidores em português brasileiro.** Uma solução educacional de ponta a ponta que classifica textos como positivos, neutros ou negativos, compara técnicas de classificação, documenta métricas e expõe inferências via API, processamento em lote e interface web.
 
