@@ -1,0 +1,1 @@
+Chromium local: dashboard, métricas, classificação, probabilidades, explicação e lote verificados; 0 erros JS.

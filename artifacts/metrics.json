@@ -1,0 +1,378 @@
+{
+  "dataset": {
+    "name": "B2W-Reviews01",
+    "source": "https://raw.githubusercontent.com/americanas-tech/b2w-reviews01/main/B2W-Reviews01.csv",
+    "license": "CC BY-NC-SA 4.0",
+    "source_rows": 132373,
+    "sha256": "821fb0bf9f7230b0fba4e4f9fadd75a66d1a9ff0b1657810791d33007eb2ab38",
+    "delimiter": ",",
+    "eligible_before_dedup": 129097,
+    "conflicting_rows_removed": 50,
+    "unique_eligible": 126673,
+    "sample_rows": 36000,
+    "class_distribution": {
+      "negativo": 9263,
+      "neutro": 4501,
+      "positivo": 22236
+    }
+  },
+  "split": {
+    "seed": 42,
+    "train": 25200,
+    "validation": 5400,
+    "test": 5400,
+    "duplicates_across_splits": 0,
+    "class_distribution": {
+      "train": {
+        "negativo": 6484,
+        "neutro": 3151,
+        "positivo": 15565
+      },
+      "validation": {
+        "negativo": 1389,
+        "neutro": 675,
+        "positivo": 3336
+      },
+      "test": {
+        "negativo": 1390,
+        "neutro": 675,
+        "positivo": 3335
+      }
+    }
+  },
+  "method": {
+    "selection": "macro_f1 validation; no test-based selection",
+    "label_mapping": {
+      "1-2": "negativo",
+      "3": "neutro",
+      "4-5": "positivo"
+    },
+    "normalization": "NFKC, casefold, email/URL/numeric masking; negation preserved"
+  },
+  "validation": {
+    "majority": {
+      "accuracy": 0.6177777777777778,
+      "macro_f1": 0.25457875457875456,
+      "weighted_f1": 0.4718192918192918
+    },
+    "lexical": {
+      "accuracy": 0.6155555555555555,
+      "macro_f1": 0.5012775858063767,
+      "weighted_f1": 0.649033681664634
+    },
+    "tfidf_nb": {
+      "accuracy": 0.8198148148148148,
+      "macro_f1": 0.6485872415653567,
+      "weighted_f1": 0.7912502695112917
+    },
+    "tfidf_logreg": {
+      "accuracy": 0.7875925925925926,
+      "macro_f1": 0.6922118119118089,
+      "weighted_f1": 0.796976747252105
+    },
+    "word_char_logreg": {
+      "accuracy": 0.7968518518518518,
+      "macro_f1": 0.6967530579183304,
+      "weighted_f1": 0.8028374292430573
+    },
+    "lsa_logreg": {
+      "accuracy": 0.7268518518518519,
+      "macro_f1": 0.6551954984482365,
+      "weighted_f1": 0.7498077212515707
+    }
+  },
+  "train_seconds": {
+    "tfidf_nb": 1.11,
+    "tfidf_logreg": 2.27,
+    "word_char_logreg": 13.44,
+    "lsa_logreg": 1.91
+  },
+  "selected_model": "word_char_logreg",
+  "test": {
+    "accuracy": 0.8046296296296296,
+    "macro_f1": 0.7050889703443822,
+    "weighted_f1": 0.8095854174339405,
+    "classification_report": {
+      "negativo": {
+        "precision": 0.8226363008971704,
+        "recall": 0.8575539568345324,
+        "f1-score": 0.839732300105671,
+        "support": 1390.0
+      },
+      "neutro": {
+        "precision": 0.367948717948718,
+        "recall": 0.42518518518518517,
+        "f1-score": 0.3945017182130584,
+        "support": 675.0
+      },
+      "positivo": {
+        "precision": 0.9038158309681489,
+        "recall": 0.8593703148425788,
+        "f1-score": 0.8810328927144174,
+        "support": 3335.0
+      },
+      "accuracy": 0.8046296296296296,
+      "macro avg": {
+        "precision": 0.6981336166046791,
+        "recall": 0.7140364856207655,
+        "f1-score": 0.7050889703443822,
+        "support": 5400.0
+      },
+      "weighted avg": {
+        "precision": 0.8159362294705979,
+        "recall": 0.8046296296296296,
+        "f1-score": 0.8095854174339405,
+        "support": 5400.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1192,
+        142,
+        56
+      ],
+      [
+        139,
+        287,
+        249
+      ],
+      [
+        118,
+        351,
+        2866
+      ]
+    ],
+    "labels": [
+      "negativo",
+      "neutro",
+      "positivo"
+    ]
+  },
+  "confidence": {
+    "threshold": 0.55,
+    "coverage": 0.9024074074074074,
+    "accuracy_on_covered": 0.8405499692181407,
+    "note": "probabilities uncalibrated; threshold is heuristic"
+  },
+  "slices": [
+    {
+      "slice": "curto_ate_40",
+      "n": 5,
+      "accuracy": 1.0,
+      "macro_f1": 0.6666666666666666
+    },
+    {
+      "slice": "medio_41_120",
+      "n": 3484,
+      "accuracy": 0.8237657864523537,
+      "macro_f1": 0.714903413343282
+    },
+    {
+      "slice": "longo_acima_120",
+      "n": 1911,
+      "accuracy": 0.7692307692307693,
+      "macro_f1": 0.672519484741401
+    },
+    {
+      "slice": "negacao",
+      "n": 1831,
+      "accuracy": 0.7618787547788094,
+      "macro_f1": 0.6668155420257346
+    }
+  ],
+  "categories": [
+    {
+      "category": "Celulares e Smartphones",
+      "n": 858,
+      "accuracy": 0.796037296037296,
+      "macro_f1": 0.663332703052031
+    },
+    {
+      "category": "Eletroportáteis",
+      "n": 492,
+      "accuracy": 0.8191056910569106,
+      "macro_f1": 0.7197146974212
+    },
+    {
+      "category": "Beleza e Perfumaria",
+      "n": 364,
+      "accuracy": 0.8296703296703297,
+      "macro_f1": 0.7089349748983982
+    },
+    {
+      "category": "Utilidades Domésticas",
+      "n": 328,
+      "accuracy": 0.8262195121951219,
+      "macro_f1": 0.7340084154066675
+    },
+    {
+      "category": "TV e Home Theater",
+      "n": 316,
+      "accuracy": 0.8069620253164557,
+      "macro_f1": 0.6499899008293389
+    },
+    {
+      "category": "Informática e Acessórios",
+      "n": 284,
+      "accuracy": 0.8133802816901409,
+      "macro_f1": 0.6994611668524712
+    },
+    {
+      "category": "Móveis",
+      "n": 277,
+      "accuracy": 0.8231046931407943,
+      "macro_f1": 0.7515664160401002
+    },
+    {
+      "category": "Casa e Construção",
+      "n": 197,
+      "accuracy": 0.7918781725888325,
+      "macro_f1": 0.7135567082698167
+    },
+    {
+      "category": "Brinquedos",
+      "n": 191,
+      "accuracy": 0.8115183246073299,
+      "macro_f1": 0.7191668605857825
+    },
+    {
+      "category": "Livros",
+      "n": 180,
+      "accuracy": 0.8,
+      "macro_f1": 0.6038629126864421
+    },
+    {
+      "category": "Automotivo",
+      "n": 159,
+      "accuracy": 0.7232704402515723,
+      "macro_f1": 0.6516325894743697
+    },
+    {
+      "category": "Eletrodomésticos",
+      "n": 154,
+      "accuracy": 0.7792207792207793,
+      "macro_f1": 0.723015873015873
+    },
+    {
+      "category": "Informática",
+      "n": 146,
+      "accuracy": 0.863013698630137,
+      "macro_f1": 0.76213105688809
+    },
+    {
+      "category": "Games",
+      "n": 135,
+      "accuracy": 0.8444444444444444,
+      "macro_f1": 0.7062642654345043
+    },
+    {
+      "category": "Esporte e Lazer",
+      "n": 125,
+      "accuracy": 0.712,
+      "macro_f1": 0.6523114056619211
+    },
+    {
+      "category": "Saúde",
+      "n": 122,
+      "accuracy": 0.819672131147541,
+      "macro_f1": 0.7507046809297168
+    },
+    {
+      "category": "Cama, Mesa e Banho",
+      "n": 114,
+      "accuracy": 0.7631578947368421,
+      "macro_f1": 0.7096308709211935
+    },
+    {
+      "category": "Bebês",
+      "n": 110,
+      "accuracy": 0.8363636363636363,
+      "macro_f1": 0.7132367149758454
+    },
+    {
+      "category": "Moda",
+      "n": 96,
+      "accuracy": 0.7708333333333334,
+      "macro_f1": 0.7023201733523599
+    },
+    {
+      "category": "Ferramentas e Jardim",
+      "n": 75,
+      "accuracy": 0.7333333333333333,
+      "macro_f1": 0.6881240846758088
+    },
+    {
+      "category": "Relógios",
+      "n": 74,
+      "accuracy": 0.7702702702702703,
+      "macro_f1": 0.5975490196078431
+    },
+    {
+      "category": "Áudio",
+      "n": 71,
+      "accuracy": 0.7605633802816901,
+      "macro_f1": 0.7180369035920954
+    },
+    {
+      "category": "Câmeras e Filmadoras",
+      "n": 67,
+      "accuracy": 0.835820895522388,
+      "macro_f1": 0.7833812304934952
+    },
+    {
+      "category": "Decoração",
+      "n": 67,
+      "accuracy": 0.8208955223880597,
+      "macro_f1": 0.7638146167557932
+    },
+    {
+      "category": "Pet Shop",
+      "n": 57,
+      "accuracy": 0.7719298245614035,
+      "macro_f1": 0.582721883679476
+    },
+    {
+      "category": "Suplementos e Vitaminas",
+      "n": 44,
+      "accuracy": 0.7954545454545454,
+      "macro_f1": 0.6900584795321638
+    },
+    {
+      "category": "Papelaria",
+      "n": 43,
+      "accuracy": 0.7674418604651163,
+      "macro_f1": 0.6373121131741821
+    },
+    {
+      "category": "Instrumentos Musicais",
+      "n": 40,
+      "accuracy": 0.75,
+      "macro_f1": 0.6475376475376476
+    },
+    {
+      "category": "Alimentos e Bebidas",
+      "n": 36,
+      "accuracy": 0.9166666666666666,
+      "macro_f1": 0.6376811594202899
+    },
+    {
+      "category": "Malas e Acessórios",
+      "n": 33,
+      "accuracy": 0.8787878787878788,
+      "macro_f1": 0.8268541494347946
+    },
+    {
+      "category": "Ar-condicionado e Aquecedores",
+      "n": 32,
+      "accuracy": 0.84375,
+      "macro_f1": 0.6813131313131313
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "scikit_learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "model_sha256": "c24869bcedb0de465aceafab07bac67c044a3044e6c579a28a1306323580138a"
+}

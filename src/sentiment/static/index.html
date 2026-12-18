@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sentiment Lab BR</title><link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">S</span><div><strong>Sentiment Lab BR</strong><small>Inteligência de feedback</small></div></div><nav><a href="#analisar">Analisar</a><a href="#avaliacao">Avaliação</a><a href="/docs">API</a></nav><span class="status" id="status">Carregando</span></header>
+<main>
+<section class="intro"><div><h1>O que seus clientes sentem?</h1><p>Classificação de avaliações em português brasileiro com modelos de NLP treinados em avaliações reais de e-commerce.</p></div><span class="meta">B2W-Reviews01 · Laboratório local</span></section>
+<div class="stats"><article><small>Base de treinamento</small><strong id="train">—</strong><span>amostra de treino</span></article><article><small>Macro F1 · teste</small><strong id="f1">—</strong><span>classes com peso igual</span></article><article><small>Acurácia · teste</small><strong id="accuracy">—</strong><span>conjunto isolado</span></article><article><small>Modelo selecionado</small><strong class="small-kpi" id="model">—</strong><span>seleção em validação</span></article></div>
+<div class="workspace" id="analisar">
+<section class="panel"><h2>Analisar avaliação</h2><p>Escreva uma avaliação fictícia ou selecione um exemplo.</p><div class="examples"><button type="button" class="example" data-text="Gostei muito do produto, chegou antes do prazo e funciona perfeitamente.">Positivo</button><button type="button" class="example" data-text="O produto chegou com defeito, não funciona e o atendimento demorou muito.">Negativo</button><button type="button" class="example" data-text="O produto é razoável, mas nada de especial.">Misto</button></div><label for="review">Texto da avaliação</label><textarea id="review" rows="6" maxlength="2000" placeholder="Digite aqui...">Gostei muito do produto, chegou antes do prazo e funciona perfeitamente.</textarea><div class="actions"><small id="length">0/2000</small><button id="run">Classificar avaliação</button></div><p class="note">Não insira informações pessoais. O serviço não salva os textos enviados.</p></section>
+<section class="panel result"><h2>Resultado da classificação</h2><div id="empty" class="empty">Faça uma análise para visualizar a polaridade, as probabilidades e os termos de apoio.</div><div id="out" hidden><div class="sentiment"><span id="label">—</span><span id="confidence">—</span></div><div id="bars"></div><div id="flag" class="note"></div><h3>Termos que apoiam a previsão</h3><div class="terms" id="terms"></div><p class="note">Probabilidades não calibradas; explicação linear aproximada. Uma previsão não representa uma certeza.</p></div><p id="error" class="error" role="alert"></p></section>
+</div>
+<section class="panel batch"><h2>Análise em lote</h2><p>Uma avaliação por linha (até 200). A distribuição resume o sentimento previsto no lote.</p><label for="batch">Avaliações</label><textarea id="batch" rows="4">Produto excelente, entrega rápida.
+Não funcionou, estou decepcionado.
+É razoável, nada de especial.</textarea><div class="actions"><span id="batchResult" aria-live="polite">—</span><button id="batchRun">Classificar lote</button></div></section>
+<section class="workspace" id="avaliacao"><article class="panel"><h2>Comparação em validação</h2><p>Macro F1; não use o teste para selecionar modelos.</p><div id="comparison"></div></article><article class="panel"><h2>Distribuição do teste</h2><p>Rótulos derivados das notas 1–2, 3 e 4–5.</p><div id="distribution"></div><p class="note">A classe neutra e textos mistos representam o maior desafio; revise previsões incertas.</p></article></section>
+</main><footer>Ricardo Oliveira Junqueira Leite · Projeto independente de portfólio inspirado no curso da UFRGS/Lúmina · Dados CC BY-NC-SA 4.0</footer><script src="/static/app.js" defer></script></body>
+</html>

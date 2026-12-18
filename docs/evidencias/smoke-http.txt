@@ -1,0 +1,7 @@
+PASS /health: modelo carregado
+PASS /api/metrics: manifesto e métricas reais
+PASS / e /static: dashboard e recursos
+PASS /api/predict: classe, probabilidade e explicação
+PASS /api/batch: contagem e distribuição
+PASS /api/predict: entrada inválida rejeitada (422)
+6 verificações HTTP aprovadas

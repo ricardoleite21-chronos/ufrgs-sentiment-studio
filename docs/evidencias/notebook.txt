@@ -1,0 +1,1 @@
+5 células executadas em IPython sem erro; kernel Jupyter externo indisponível por restrição de sockets.

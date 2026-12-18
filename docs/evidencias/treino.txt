@@ -1,0 +1,6 @@
+Dataset: {'source_rows': 132373, 'sha256': '821fb0bf9f7230b0fba4e4f9fadd75a66d1a9ff0b1657810791d33007eb2ab38', 'delimiter': ',', 'eligible_before_dedup': 129097, 'conflicting_rows_removed': 50, 'unique_eligible': 126673, 'sample_rows': 36000, 'class_distribution': {'negativo': 9263, 'neutro': 4501, 'positivo': 22236}} splits [25200, 5400, 5400]
+tfidf_nb {'accuracy': 0.8198148148148148, 'macro_f1': 0.6485872415653567, 'weighted_f1': 0.7912502695112917} 1.11
+tfidf_logreg {'accuracy': 0.7875925925925926, 'macro_f1': 0.6922118119118089, 'weighted_f1': 0.796976747252105} 2.27
+word_char_logreg {'accuracy': 0.7968518518518518, 'macro_f1': 0.6967530579183304, 'weighted_f1': 0.8028374292430573} 13.44
+lsa_logreg {'accuracy': 0.7268518518518519, 'macro_f1': 0.6551954984482365, 'weighted_f1': 0.7498077212515707} 1.91
+Winner: word_char_logreg test: {'accuracy': 0.8046296296296296, 'macro_f1': 0.7050889703443822, 'weighted_f1': 0.8095854174339405} artifact bytes: 1400212

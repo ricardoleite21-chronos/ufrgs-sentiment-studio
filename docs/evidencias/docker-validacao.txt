@@ -1,0 +1,15 @@
+Validação local do Dockerfile — 18/12/2026
+Docker CLI: 28.5.2 (pacote estático oficial)
+Docker daemon: tentativa local de inicialização sem privilégios
+Resultado: failed to load listeners: can't create unix socket: socket: operation not permitted.
+Build/run Docker: não executados (daemon indisponível).
+Hadolint 2.17.0: Dockerfile aprovado sem diagnósticos.
+Sintaxe bash de scripts/smoke-docker.sh: aprovada.
+Smoke test HTTP: executado separadamente contra API Uvicorn local, 6 verificações aprovadas.
+Validação nativa programada em .github/workflows/ci.yml (job docker):
+- docker build --pull
+- docker run com porta dinâmica vinculada ao loopback
+- UID não-root 10001
+- 6 verificações HTTP
+- healthcheck healthy
+- publicação de logs como artefatos
